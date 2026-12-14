@@ -13,7 +13,7 @@
     --accent-dark:#8fd400;
     --sale:#ff4d5e;
     --radius:18px;
-    --display:'Bebas Neue', 'Oswald', Impact, sans-serif;
+    --display:'Montserrat', 'Segoe UI', Arial, sans-serif;
     --body:'Poppins', 'Segoe UI', Arial, sans-serif;
 }
 
@@ -40,8 +40,8 @@ button, input{
 
 h1, h2, .section-title, .detail-title, #categoryTitle, .search-title{
     font-family:var(--display);
-    font-weight:400;
-    letter-spacing:1.5px;
+    font-weight:800;
+    letter-spacing:0.2px;
 }
 
 
@@ -85,8 +85,8 @@ h1, h2, .section-title, .detail-title, #categoryTitle, .search-title{
 
 .splash-content h1{
     color:#fff;
-    font-size:56px;
-    letter-spacing:6px;
+    font-size:40px;
+    letter-spacing:4px;
     line-height:1;
     animation:glowText 1.5s ease-in-out infinite alternate;
 }
@@ -146,9 +146,9 @@ header{
 }
 
 .top h1{
-    font-size:34px;
-    line-height:1;
-    letter-spacing:3px;
+    font-size:26px;
+    line-height:1.05;
+    letter-spacing:2px;
     color:#fff;
     text-shadow:0 0 10px rgba(255,255,255,0.35);
 }
@@ -253,8 +253,8 @@ header{
 }
 
 .banner h2{
-    font-size:40px;
-    line-height:1;
+    font-size:28px;
+    line-height:1.15;
     color:#fff;
 }
 
@@ -289,7 +289,7 @@ header{
 
 .section-title{
     margin:28px 15px 6px;
-    font-size:30px;
+    font-size:22px;
     color:#fff;
     display:flex;
     align-items:center;
@@ -375,6 +375,7 @@ header{
 
 .offer-card p{
     color:var(--accent);
+    font-family:var(--display);
     font-size:18px;
     font-weight:700;
     margin-top:2px;
@@ -454,8 +455,9 @@ header{
     text-align:center;
     border-radius:14px;
     font-family:var(--display);
-    font-size:28px;
-    letter-spacing:3px;
+    font-weight:800;
+    font-size:20px;
+    letter-spacing:2px;
     color:var(--accent);
     transition:transform 0.2s, border-color 0.2s;
 }
@@ -473,7 +475,7 @@ header{
 #categoryTitle,
 .search-title{
     margin:15px;
-    font-size:36px;
+    font-size:26px;
     color:#fff;
 }
 
@@ -503,7 +505,7 @@ header{
 
 .product h3{
     font-size:14px;
-    font-weight:600;
+    font-weight:500;
     line-height:1.35;
     margin-top:10px;
 }
@@ -517,7 +519,8 @@ header{
 
 .price-row p{
     color:var(--accent);
-    font-size:19px;
+    font-family:var(--display);
+    font-size:18px;
     font-weight:700;
     margin:0;
 }
@@ -594,8 +597,8 @@ header{
 }
 
 .detail-title{
-    font-size:38px;
-    line-height:1.05;
+    font-size:26px;
+    line-height:1.25;
     margin-top:18px;
 }
 
@@ -606,7 +609,8 @@ header{
 }
 
 .detail-price{
-    font-size:30px;
+    font-family:var(--display);
+    font-size:28px;
     font-weight:800;
     color:var(--accent);
     margin:8px 0;
@@ -719,8 +723,8 @@ footer img{
 }
 
 footer h2{
-    font-size:40px;
-    letter-spacing:4px;
+    font-size:30px;
+    letter-spacing:3px;
     color:var(--accent);
     line-height:1;
 }
@@ -802,7 +806,7 @@ footer > p{
 
 .developer-box h2{
     margin:6px 0;
-    font-size:32px;
+    font-size:24px;
     color:var(--accent);
 }
 
@@ -839,7 +843,7 @@ footer > p{
     }
 
     .banner h2{
-        font-size:64px;
+        font-size:44px;
     }
 
     .banner p{
@@ -847,7 +851,7 @@ footer > p{
     }
 
     .section-title{
-        font-size:36px;
+        font-size:28px;
     }
 
     .offer-card{

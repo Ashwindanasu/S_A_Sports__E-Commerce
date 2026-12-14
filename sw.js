@@ -1,7 +1,7 @@
 // Service worker: makes the shop installable as an app.
 // Network first (so changes pushed to GitHub show up straight away), the saved copy only when offline.
-const CACHE = 'sa-sports-v1';
-const FILES = ['./', './index.html', './style.css', './script.js?v=3', './sa_spaorts.png', './shop_image.jpeg',
+const CACHE = 'sa-sports-v2';
+const FILES = ['./', './index.html', './style.css?v=2','./script.js?v=3', './sa_spaorts.png', './shop_image.jpeg',
   './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable.png', './icon-maskable-192.png'];
 
 self.addEventListener('install', (e) => {
